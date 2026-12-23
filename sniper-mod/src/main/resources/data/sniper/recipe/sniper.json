@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["IIS", " DI", " I "],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:spyglass",
+    "D": "minecraft:diamond"
+  },
+  "result": { "id": "sniper:sniper", "count": 1 }
+}

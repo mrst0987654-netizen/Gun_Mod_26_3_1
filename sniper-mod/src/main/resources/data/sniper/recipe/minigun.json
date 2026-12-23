@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["IIB", "DRI", " I "],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:iron_block",
+    "D": "minecraft:diamond",
+    "R": "minecraft:redstone_block"
+  },
+  "result": { "id": "sniper:minigun", "count": 1 }
+}
