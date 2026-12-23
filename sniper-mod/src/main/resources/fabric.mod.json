@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sniper",
+  "version": "${version}",
+  "name": "Sniper Mod",
+  "description": "Guns for Minecraft 26.3",
+  "authors": ["Example"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/sniper/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.sniper.SniperMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
