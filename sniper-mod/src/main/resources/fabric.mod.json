@@ -2,21 +2,19 @@
   "schemaVersion": 1,
   "id": "sniper",
   "version": "${version}",
-  "name": "Sniper Mod",
-  "description": "Guns for Minecraft 26.3",
-  "authors": ["Example"],
-  "contact": {},
+  "name": "Sniper",
+  "description": "Fuegt Hitscan-Waffen mit unendlicher Munition hinzu: Sniper, Pistole, Schrotflinte, Sturmgewehr, Railgun, Minigun und RPG.",
+  "authors": ["Dein Name"],
   "license": "MIT",
   "icon": "assets/sniper/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "com.example.sniper.SniperMod"
-    ]
+    "main": ["com.example.sniper.SniperMod"]
   },
   "depends": {
-    "fabricloader": ">=0.20.1",
+    "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
-    "java": ">=25"
+    "java": ">=25",
+    "fabric-api": "*"
   }
 }
