@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:diamond", "minecraft:ender_pearl", "minecraft:iron_ingot", "minecraft:redstone_block"]}]
+      }
+    }
+  },
+  "requirements": [["has_ingredient"]],
+  "rewards": {"recipes": ["sniper:railgun"]}
+}

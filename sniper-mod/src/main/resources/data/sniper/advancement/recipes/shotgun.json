@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["minecraft:iron_ingot", "minecraft:piston"]}]
+      }
+    },
+    "has_tag_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "#minecraft:planks"}]
+      }
+    }
+  },
+  "requirements": [["has_ingredient", "has_tag_planks"]],
+  "rewards": {"recipes": ["sniper:shotgun"]}
+}
