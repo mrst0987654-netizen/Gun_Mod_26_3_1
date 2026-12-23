@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "sniper:sniper_shot",
+    "sniper:gun_shot"
+  ]
+}

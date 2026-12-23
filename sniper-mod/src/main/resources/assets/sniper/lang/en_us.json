@@ -1,0 +1,14 @@
+{
+  "itemGroup.sniper.weapons": "Sniper Weapons",
+  "item.sniper.sniper": "Sniper",
+  "item.sniper.pistol": "Pistol",
+  "item.sniper.shotgun": "Shotgun",
+  "item.sniper.rifle": "Assault Rifle",
+  "item.sniper.railgun": "Railgun",
+  "death.attack.sniper_shot": "%1$s was sniped",
+  "death.attack.sniper_shot.player": "%1$s was sniped by %2$s",
+  "death.attack.gun_shot": "%1$s was shot",
+  "death.attack.gun_shot.player": "%1$s was shot by %2$s",
+  "item.sniper.minigun": "Minigun",
+  "item.sniper.rpg": "RPG"
+}
