@@ -1,0 +1,13 @@
+Das ist eine sichtbare Kopie der Datei .github/workflows/build.yml.
+
+Der Ordner ".github" beginnt mit einem Punkt und wird von manchen Systemen versteckt.
+GitHub braucht die Workflow-Datei aber genau unter diesem Pfad:
+
+    .github/workflows/build.yml
+
+Falls du den versteckten Ordner nicht hochladen kannst:
+1. Im Repository auf GitHub "Add file" -> "Create new file" klicken.
+2. Ins Namensfeld  .github/workflows/build.yml  eintippen (jeder Schraegstrich erzeugt einen Ordner).
+3. Den Inhalt der Datei build.yml aus diesem Ordner einfuegen und "Commit changes" klicken.
+
+Der Ordner WORKFLOW_KOPIE selbst wird fuer den Build nicht gebraucht und kann im Repository entfallen.
